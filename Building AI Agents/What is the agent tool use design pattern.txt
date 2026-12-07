@@ -1,0 +1,47 @@
+SUMMARY: AGENT TOOL USE DESIGN PATTERN
+
+The tool use design pattern enables AI agents to interact with external tools (e.g., APIs, databases, functions) to complete tasks that a language model alone cannot handle.
+
+WHAT IT IS
+
+* Allows LLMs to call external tools such as calculators, APIs, or application functions
+* Extends agent capabilities beyond text generation to real-world actions and data retrieval
+
+WHY IT MATTERS
+
+* Enables access to real-time and structured data
+* Allows automation of complex workflows
+* Reduces need for human intervention in repetitive or data-driven tasks
+
+USE CASES
+
+* Querying databases for customer data (e.g., travel preferences, loyalty points)
+* Connecting to systems like CRM to answer customer questions
+* Automating workflows (e.g., reading emails, retrieving info, forwarding to support)
+
+HOW IT WORKS
+
+* The agent interprets user input using natural language
+* Selects and calls the appropriate tool or function
+* Uses tool output to generate a final response
+
+KEY FEATURES
+
+* Multiple tools can be combined to complete tasks
+* Agents can decide when to call tools automatically or be forced to use them
+* LLMs handle reasoning, while tools provide accurate and external data
+
+IMPORTANT CONSIDERATIONS
+
+* Security: Limit agent access to only necessary tools and data
+* Reliability: Handle errors when tools or services fail
+* Control: Decide when tool usage should be automatic or required
+
+EXAMPLE BEHAVIOR
+
+* User asks for available destinations → agent calls a function to retrieve list
+* User asks about a specific destination → agent checks availability via another tool
+* User asks complex question → agent combines LLM reasoning with tool data to answer accurately
+
+KEY TAKEAWAY
+The tool use design pattern enhances AI agents by combining LLM reasoning with external tools, enabling more powerful, accurate, and automated task execution. 

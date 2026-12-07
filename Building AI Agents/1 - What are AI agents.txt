@@ -1,0 +1,38 @@
+
+### **Summary: What Are AI Agents?**
+
+AI agents are systems that use a **large language model (LLM)** along with **memory** and **tools** to understand user requests, plan actions, and complete tasks.
+
+#### **Key Components**
+
+* **LLM (Reasoning):** Interprets user input, creates a plan, and executes it.
+* **Memory:**
+
+  * *Short-term* → keeps track of the current conversation.
+  * *Long-term* → stores data to improve performance over time.
+* **Tools:** External functions, APIs, or data sources the agent uses to perform actions.
+
+#### **How It Works**
+
+The agent:
+
+1. Understands the user’s request.
+2. Decides which tools to use.
+3. Uses memory for context.
+4. Executes a plan to complete the task.
+
+#### **Example**
+
+A travel agent AI:
+
+* Uses a tool (function) to pick random destinations.
+* Understands natural language like “plan me a day trip.”
+* Remembers previous suggestions and avoids repeating them.
+
+#### **Key Takeaway**
+
+AI agents combine reasoning, memory, and tools to act autonomously and handle tasks in a more human-like, context-aware way.
+
+---
+
+If you want, I can turn this into super short bullet notes or a visual diagram.

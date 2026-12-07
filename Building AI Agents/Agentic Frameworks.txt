@@ -1,0 +1,43 @@
+SUMMARY: AGENTIC FRAMEWORKS
+
+Agentic frameworks are tools that help developers build and manage AI agents more effectively, especially for task execution, context management, and collaboration.
+
+WHY THEY ARE USED
+
+* Task management: Determine which agent handles specific tasks
+* Context awareness: Help agents understand environment state and available resources
+* Collaboration: Enable multiple agents to communicate and work together
+* Evaluation: Provide tools to monitor and improve agent performance
+
+KEY FRAMEWORKS
+
+* Azure AI Agent Service
+  Best for single-agent systems
+  Integrates well with Azure services and ecosystem
+
+* Semantic Kernel
+  Enterprise-focused and production-ready
+  Supports C#, Java, and Python
+  Strong developer experience with many integrations
+
+* AutoGen
+  Research-focused framework
+  Ideal for experimentation and testing new agent concepts
+  Strong support for multi-agent systems
+
+HOW TO CHOOSE
+
+* Start with a single agent using Azure AI Agent Service
+* Scale to multi-agent systems when needed:
+  Use Semantic Kernel for production environments
+  Use AutoGen for research and experimentation
+
+EXAMPLES
+
+* Agents can use tools such as functions to perform tasks (e.g., travel planning)
+* Agents can generate outputs like trip plans
+* With built-in tools (e.g., code interpreter), agents can generate and execute code, such as creating charts
+
+KEY TAKEAWAY
+Agentic frameworks provide structure, scalability, and flexibility, making it easier to build, coordinate, and evaluate AI agents in real-world applications.
+

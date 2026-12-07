@@ -1,0 +1,32 @@
+SUMMARY: HOW TO DESIGN GOOD AI AGENTS
+
+Good AI agents are designed around three key principles: space, time, and core.
+
+SPACE (Environment)
+
+* Defines where the agent operates and how users interact with it
+* Should connect people, events, and knowledge
+* Agents should be easy to find and able to move between foreground and background use
+* Applications should clearly communicate what the agent does and its limitations
+
+TIME (Behavior Over Time)
+
+* Focuses on how the agent evolves through user interactions
+* Agents improve by using past interactions and long-term memory
+* Interfaces should show conversation history to provide context and continuity
+
+CORE (Handling Uncertainty)
+
+* Accepts that AI decisions involve uncertainty
+* Emphasizes trust, transparency, and user control
+* Users should have controls (e.g., start/stop, feedback, adjustments) similar to media controls
+
+APPLICATION IN PRACTICE
+
+* Clearly define agent capabilities and limitations through instructions
+* Guide users with suggested interactions and prompts
+* Allow flexible inputs (e.g., specific or random requests)
+* Maintain context to provide better, more relevant responses
+
+KEY TAKEAWAY
+Designing effective AI agents requires clear user experience (space), continuous learning and context (time), and transparency with user control (core) to build trust and usability.
